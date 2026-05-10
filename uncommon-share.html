@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>share a story — uncommon women</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="uncommon-styles.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a href="index.html" class="wordmark">uncommon women</a>
+    <nav class="primary">
+      <a href="uncommon-rebels.html"        data-cat="rebels">rebels</a>
+      <a href="uncommon-adventurers.html"   data-cat="adventurers">adventurers</a>
+      <a href="uncommon-inventors.html"     data-cat="inventors">inventors</a>
+      <a href="uncommon-icons.html"         data-cat="icons">icons</a>
+      <a href="uncommon-athletes.html"      data-cat="athletes">athletes</a>
+      <a href="uncommon-humanitarians.html" data-cat="humanitarians">humanitarians</a>
+      <a href="uncommon-share.html"         data-cat="share">share a story</a>
+    </nav>
+  </div>
+</header>
+
+<main class="share">
+  <div class="reveal">
+    <h2>know an uncommon woman we&rsquo;re missing?</h2>
+    <p>this archive grows by hand. submit a name, a sentence, a source.</p>
+  </div>
+  <form class="reveal" id="story-form">
+    <input type="text" name="nominee" placeholder="her name" required>
+    <input type="email" name="sender" placeholder="your email" required>
+    <textarea name="story" placeholder="a sentence about why she belongs here" required></textarea>
+    <button type="submit">submit her story →</button>
+  </form>
+</main>
+
+<footer>
+  <div>uncommon women — an archive by en kelly</div>
+  <div>&copy; <span id="yr"></span></div>
+</footer>
+
+<script src="uncommon-data.js"></script>
+<script>
+  setActiveNav("share");
+
+  document.getElementById("story-form").addEventListener("submit", event => {
+    event.preventDefault();
+
+    const form = event.currentTarget;
+    const nominee = form.elements.nominee.value.trim();
+    const sender = form.elements.sender.value.trim();
+    const story = form.elements.story.value.trim();
+    const subject = "Uncommon Women submission: " + nominee;
+    const body = [
+      "Name: " + nominee,
+      "Submitted by: " + sender,
+      "",
+      story
+    ].join("\n");
+
+    window.location.href =
+      "mailto:hi@enkelly.com?subject=" + encodeURIComponent(subject) +
+      "&body=" + encodeURIComponent(body);
+    form.querySelector("button").textContent = "opening email...";
+  });
+</script>
+</body>
+</html>
