@@ -22,9 +22,6 @@ const WOMEN = {
     {n:"Nellie Bly", y:"1864 – 1922", img:"Nelly Bly.jpeg",
      blurb:"Faked insanity to expose a women’s asylum, then circled the globe in 72 days.",
      bio:"Pioneer of investigative journalism. In 1887 she had herself committed to the Blackwell’s Island women’s asylum in New York, then published a searing exposé that triggered a grand jury investigation and reform of the city’s mental institutions. Two years later she travelled around the world alone in 72 days — beating the fictional record of Phileas Fogg and filing dispatches the entire way."},
-    {n:"Ruth Bader Ginsburg", y:"1933 – 2020", img:"Ruth Bader Ginsburg.jpg",
-     blurb:"Lawyer who dismantled gender discrimination in US law, one statute at a time, before joining the Supreme Court.",
-     bio:"Co-founder of the ACLU Women’s Rights Project. Across the 1970s she argued six landmark sex-discrimination cases before the Supreme Court — and won five — strategically choosing male plaintiffs to teach an all-male court that gender bias hurt everyone. Appointed to the Court herself in 1993, she served 27 years as the “Notorious RBG,” known equally for her majority opinions on the Virginia Military Institute case and her later, fiercer dissents."},
     {n:"Sophie Scholl", y:"1921 – 1943", img:"Sophie Scoll.jpg",
      blurb:"21-year-old member of the White Rose who distributed anti-Nazi leaflets in Munich.",
      bio:"A philosophy student at the University of Munich, Sophie helped lead the White Rose — a non-violent student resistance group that wrote and distributed leaflets condemning the Nazi regime and the murder of Europe’s Jews. She was caught dropping leaflets in the university atrium, tried, and guillotined four days later. Her last recorded words to her cellmate were, “Such a fine, sunny day, and I have to go.”"},
@@ -37,6 +34,36 @@ const WOMEN = {
     {n:"Victoria Woodhull", y:"1838 – 1927", img:"Victoria Woodhull.jpg",
      blurb:"First woman to run for President of the United States — in 1872, before she could vote.",
      bio:"Stockbroker, newspaper publisher, and free-love advocate. She and her sister Tennessee opened the first woman-run brokerage on Wall Street. In 1872 she ran for the US presidency on the Equal Rights Party ticket with Frederick Douglass as her would-be running mate, half a century before the 19th Amendment. She spent election day in jail on obscenity charges for publishing the truth about a famous preacher’s adultery."}
+    ,{n:"Cheng Benhua", y:"1914 – 1938", img:"Cheng Benhua.png",
+     blurb:"Chinese resistance fighter remembered for defiance in the face of execution.",
+     bio:"A young anti-Japanese resistance fighter during the Second Sino-Japanese War, Cheng Benhua became an enduring symbol of courage after a photograph showed her smiling calmly moments before her execution in 1938. Her composure under occupation and captivity turned her into a national emblem of resistance and sacrifice."},
+    {n:"Irena Sendler", y:"1910 – 2008", img:"Irena Sendler.jpg",
+     blurb:"Polish social worker who helped smuggle Jewish children out of the Warsaw Ghetto.",
+     bio:"A Polish nurse and social worker in the underground Żegota network, Irena Sendler used forged papers, ambulances, sacks, and hidden routes to rescue Jewish children from the Warsaw Ghetto. She recorded their real names in jars so families might be reunited after the war, survived torture by the Gestapo, and refused to betray her network."},
+    {n:"Josefina “Joey” Guerrero", y:"1917 – 1996", img:"Josefina Joey Guerrero.png",
+     blurb:"Filipina resistance courier known as the Leper Spy of World War II.",
+     bio:"Diagnosed with Hansen’s disease during the Japanese occupation of the Philippines, Josefina “Joey” Guerrero used the stigma around her illness to pass checkpoints as a courier for the resistance. She carried maps and intelligence through Manila, helped guide Allied forces, and later fought for humane treatment of people with leprosy."},
+    {n:"Mary Edwards Walker", y:"1832 – 1919", img:"Mary Edwards Walker.jpg",
+     blurb:"Civil War surgeon, dress reformer, and the only woman awarded the Medal of Honor.",
+     bio:"Dr. Mary Edwards Walker served as a Union Army surgeon during the Civil War, crossed battle lines to treat civilians, and was held as a prisoner of war. A fierce advocate for abolition, women’s rights, and dress reform, she remains the only woman ever awarded the Medal of Honor."},
+    {n:"Milunka Savić", y:"c. 1888 – 1973", img:"Milunka Savi.jpg",
+     blurb:"Serbian soldier who fought in place of her brother and became one of history’s most decorated women in combat.",
+     bio:"Milunka Savić joined the Serbian army disguised as her brother during the Balkan Wars and went on to fight through World War I. Wounded repeatedly and decorated by several Allied nations, she became one of the most honored female combatants in modern military history."},
+    {n:"Noor Inayat Khan", y:"1914 – 1944", img:"Noor Inayat Khan.jpeg",
+     blurb:"SOE wireless operator who transmitted from occupied France until her capture.",
+     bio:"A writer, musician, and descendant of Tipu Sultan, Noor Inayat Khan became the first female wireless operator sent by Britain’s Special Operations Executive into occupied France. Working under the codename Madeleine, she kept transmitting after her network collapsed, was captured by the Gestapo, and was executed at Dachau."},
+    {n:"Odette Sansom", y:"1912 – 1995", img:"Odette Sansom.jpg",
+     blurb:"SOE courier who survived torture and a death sentence during World War II.",
+     bio:"Odette Sansom served as a courier for Britain’s Special Operations Executive in occupied France. Captured with Peter Churchill, she endured brutal interrogation, protected fellow agents with deliberate misinformation, survived Ravensbrück, and became the first woman awarded the George Cross."},
+    {n:"Olga of Kyiv", y:"c. 890 – 969", img:"Olga of Kyiv.jpg",
+     blurb:"Kievan ruler famed for vengeance, political force, and conversion to Christianity.",
+     bio:"Olga of Kyiv ruled Kievan Rus as regent after the murder of her husband Igor. Medieval chronicles remember her for a campaign of calculated revenge against the Drevlians, but she also centralized tribute systems and became one of the first rulers of Rus to convert to Christianity."},
+    {n:"Queen Nzinga", y:"1583 – 1663", img:"Queen Nzinga.jpg",
+     blurb:"Queen of Ndongo and Matamba who resisted Portuguese expansion for decades.",
+     bio:"Nzinga Mbande, queen of Ndongo and Matamba in present-day Angola, used diplomacy, military strategy, and shifting alliances to resist Portuguese colonial power and the Atlantic slave trade. She negotiated as an equal, commanded armies, and remains a powerful symbol of African sovereignty."},
+    {n:"Qiu Jin", y:"1875 – 1907", img:"Qiu Jin.jpg",
+     blurb:"Chinese revolutionary, feminist writer, and martyr against the Qing dynasty.",
+     bio:"Qiu Jin was a poet, journalist, educator, and revolutionary who argued fiercely for women’s education, against foot binding, and for the overthrow of the Qing dynasty. She founded a women’s journal, trained with revolutionaries, and was executed after an uprising plot, becoming a lasting icon of Chinese feminism and resistance."}
   ],
 
   adventurers: [
@@ -67,15 +94,33 @@ const WOMEN = {
     {n:"Stephanie Kwolek", y:"1923 – 2014", img:"Stephanie Kwolek.jpeg",
      blurb:"Invented Kevlar — the fiber in every modern bulletproof vest.",
      bio:"A DuPont chemist working on a high-performance fiber for car tires, Kwolek made an unexpected solution that her colleagues told her to throw away — it looked “off.” She insisted on testing it. The result was a fiber five times stronger than steel by weight: Kevlar. It is now in body armor, helmets, fiber-optic cable, suspension bridges, and the Mars rover. She held seventeen patents."}
+    ,{n:"Lise Meitner", y:"1878 – 1968", img:"Lise Meitner.jpg",
+     blurb:"Physicist who helped explain nuclear fission and was denied the Nobel recognition her work deserved.",
+     bio:"Austrian-Swedish physicist Lise Meitner worked with Otto Hahn on radioactivity and, after fleeing Nazi Germany, helped identify and explain nuclear fission with her nephew Otto Frisch. Though Hahn alone received the Nobel Prize, Meitner’s theoretical insight reshaped twentieth-century physics."},
+    {n:"Marian Croak", y:"b. 1955", img:"Marian Croak.jpg",
+     blurb:"Engineer and inventor whose work helped make internet voice calls possible.",
+     bio:"Engineer Marian Croak holds hundreds of patents, many tied to Voice over Internet Protocol technology that helped make internet calling practical at scale. Her work at Bell Labs and Google helped shape modern digital communication, and she became one of the first Black women inducted into the National Inventors Hall of Fame."}
   ],
 
   icons: [
     {n:"Betty White", y:"1922 – 2021", img:"Betty White.jpg",
      blurb:"80-year career in television. Funnier at 90 than most comedians at 30.",
      bio:"A pioneer of early television — one of the first women both in front of and behind the camera as a producer of her own 1950s sitcom Life with Elizabeth. Across eight decades she became Sue Ann Nivens, Rose Nylund, the Oscar-host-by-popular-petition at 88, and the longest-credited entertainer in TV history. She was a lifelong animal-rights activist and gave away most of her fortune to animal welfare."},
+    {n:"Ruth Bader Ginsburg", y:"1933 – 2020", img:"Ruth Bader Ginsburg.jpg",
+     blurb:"Lawyer who dismantled gender discrimination in US law, one statute at a time, before joining the Supreme Court.",
+     bio:"Co-founder of the ACLU Women’s Rights Project. Across the 1970s she argued six landmark sex-discrimination cases before the Supreme Court — and won five — strategically choosing male plaintiffs to teach an all-male court that gender bias hurt everyone. Appointed to the Court herself in 1993, she served 27 years as the “Notorious RBG,” known equally for her majority opinions on the Virginia Military Institute case and her later, fiercer dissents."},
     {n:"Michelle Obama", y:"b. 1964", img:"Michelle Obama.jpeg",
      blurb:"Lawyer, first African-American First Lady, and the most-admired woman in America for years on end.",
      bio:"Princeton and Harvard Law graduate, Chicago corporate lawyer turned public-service executive. As First Lady (2009–2017) she launched Let’s Move!, the largest childhood-health initiative in US history, and Reach Higher, which sent record numbers of low-income students to college. Her memoir Becoming is the best-selling memoir in US publishing history."}
+    ,{n:"Claudia Goldin", y:"b. 1946", img:"Claudia Goldin.jpg",
+     blurb:"Nobel-winning economist who transformed the study of women, work, and the gender pay gap.",
+     bio:"Economic historian Claudia Goldin won the Nobel Memorial Prize in Economic Sciences for work explaining women’s labor-force participation, education, family choices, and persistent gender earnings gaps across centuries. Her research gave public language and evidence to patterns long treated as private problems."},
+    {n:"Elinor Ostrom", y:"1933 – 2012", img:"Elinor Ostrom.jpg",
+     blurb:"Political economist who showed communities can govern shared resources without collapse.",
+     bio:"Elinor Ostrom became the first woman to win the Nobel Memorial Prize in Economic Sciences. Through fieldwork on forests, fisheries, irrigation systems, and local institutions, she challenged simplistic ideas about the tragedy of the commons and showed how communities can successfully govern shared resources."},
+    {n:"Hürrem Sultan", y:"c. 1502 – 1558", img:"H rrem Sultan.jpg",
+     blurb:"Ottoman imperial consort whose political influence reshaped the court.",
+     bio:"Known in Europe as Roxelana, Hürrem Sultan rose from enslavement to become the legal wife of Suleiman the Magnificent and one of the most influential women of the Ottoman court. She corresponded diplomatically, sponsored major charitable architecture, and helped define the era later called the Sultanate of Women."}
   ],
 
   athletes: [
@@ -88,6 +133,9 @@ const WOMEN = {
     {n:"Simone Biles", y:"b. 1997", img:"Simone Biles.jpeg",
      blurb:"Most decorated gymnast in history. Has five skills named after her — because no one else can do them.",
      bio:"Eleven-time Olympic medalist and 30-time World Championship medalist — more than anyone, of any gender, in the history of gymnastics. She has had five skills officially named after her in the Code of Points, including the Biles II, a triple-twisting double tuck on floor that the sport literally had to invent a scoring level for. She has also re-shaped the conversation around mental health in elite sport."}
+    ,{n:"Oksana Masters", y:"b. 1989", img:"Oksana Masters.png",
+     blurb:"Multi-sport Paralympic champion across rowing, cycling, biathlon, and skiing.",
+     bio:"Born in Ukraine with radiation-related birth differences and later adopted in the United States, Oksana Masters became one of the most decorated Paralympians of her generation. She has won medals across summer and winter sports, turning endurance, adaptation, and refusal into a career of astonishing range."}
   ],
 
   humanitarians: [
@@ -112,28 +160,43 @@ const WOMEN = {
     {n:"Wangari Maathai", y:"1940 – 2011", img:"Wangari Maathai.jpeg",
      blurb:"Founder of the Green Belt Movement; first African woman to win the Nobel Peace Prize.",
      bio:"Kenyan biologist, the first woman in East and Central Africa to earn a doctorate. In 1977 she founded the Green Belt Movement, mobilizing rural women to plant trees against the deforestation, soil erosion, and water scarcity wrecking their land. The movement has planted more than 51 million trees. In 2004 she became the first African woman awarded the Nobel Peace Prize."}
+    ,{n:"Fatima al-Fihri", y:"c. 800 – 880", img:"Fatima al Fihri.png",
+     blurb:"Founder of al-Qarawiyyin, often described as the world’s oldest continually operating university.",
+     bio:"Fatima al-Fihri used her inheritance to found the al-Qarawiyyin mosque and learning center in Fez in 859. The institution grew into a major center of scholarship and is often cited as the oldest continually operating degree-granting university in the world."},
+    {n:"Florence Nightingale", y:"1820 – 1910", img:"Florence Nightingale.jpg",
+     blurb:"Nurse, statistician, and reformer who transformed modern hospital care.",
+     bio:"Florence Nightingale became famous for nursing during the Crimean War, but her deeper legacy was systemic reform. She used evidence, statistics, hospital design, and political pressure to reduce preventable deaths and professionalize nursing as a disciplined public-health practice."},
+    {n:"Gisella Perl", y:"1907 – 1988", img:"Gisella Perl.jpg",
+     blurb:"Jewish gynecologist who treated women in Auschwitz under impossible conditions.",
+     bio:"Hungarian Jewish physician Gisella Perl was deported to Auschwitz, where she secretly treated women with no instruments, anesthesia, or safety. After surviving the camps, she rebuilt her medical career, delivered thousands of babies, and testified to the impossible moral terrain forced on prisoners by Nazi violence."},
+    {n:"Leila Janah", y:"1982 – 2020", img:"Leila Janah.jpg",
+     blurb:"Social entrepreneur who built digital-work pathways for people excluded from the global economy.",
+     bio:"Leila Janah founded Samasource to connect people living in poverty to dignified digital work, arguing that talent is universal but opportunity is not. Her model linked technology companies with workers in underserved communities and helped push ethical sourcing into conversations about the future of work."},
+    {n:"Sunitha Krishnan", y:"b. 1972", img:"Sunitha Krishnan.jpg",
+     blurb:"Indian activist who co-founded Prajwala to fight sex trafficking and support survivors.",
+     bio:"Sunitha Krishnan co-founded Prajwala in Hyderabad to rescue and support survivors of sex trafficking through shelter, education, legal advocacy, and rehabilitation. A survivor herself, she has spent decades confronting organized exploitation while insisting that recovery requires dignity, work, and community."}
   ]
 };
 
 const CATEGORIES = [
-  { slug:"rebels",        page:"uncommon-rebels.html",        roman:"i",   feature:2,
+  { slug:"rebels",        page:"uncommon-rebels.html",        roman:"i",   featureName:"Marie Colvin",
     intro:"women who said no when no was dangerous — to empires, to occupations, to the men in the room." },
-  { slug:"adventurers",   page:"uncommon-adventurers.html",   roman:"ii",  feature:0,
+  { slug:"adventurers",   page:"uncommon-adventurers.html",   roman:"ii",  featureName:"Amelia Earhart",
     intro:"the first to fly it, climb it, orbit it. pilots and cosmonauts and women who walked into thin air on purpose." },
-  { slug:"inventors",     page:"uncommon-inventors.html",     roman:"iii", feature:2,
+  { slug:"inventors",     page:"uncommon-inventors.html",     roman:"iii", featureName:"Marie Curie",
     intro:"two nobel prizes. the software that landed apollo. a bulletproof fiber. they saw it first." },
-  { slug:"icons",         page:"uncommon-icons.html",         roman:"iv",  feature:0,
+  { slug:"icons",         page:"uncommon-icons.html",         roman:"iv",  featureName:"Betty White",
     intro:"faces and voices that re-wrote what a stage, a sentence, or a sitcom could hold." },
-  { slug:"athletes",      page:"uncommon-athletes.html",      roman:"v",   feature:0,
+  { slug:"athletes",      page:"uncommon-athletes.html",      roman:"v",   featureName:"Margot Fonteyn",
     intro:"when the body becomes argument." },
-  { slug:"humanitarians", page:"uncommon-humanitarians.html", roman:"vi",  feature:2,
+  { slug:"humanitarians", page:"uncommon-humanitarians.html", roman:"vi",  featureName:"Malala Yousafzai",
     intro:"a bus seat. a robe. a schoolbook. a forest. the small, repeated acts that bend the country." }
 ];
 
 /* ----------------- helpers ----------------- */
 
 function renderCategory(slug, gridEl){
-  WOMEN[slug].forEach(w => {
+  [...WOMEN[slug]].sort((a, b) => a.n.localeCompare(b.n)).forEach(w => {
     const card = document.createElement("button");
     card.className = "card reveal";
     card.setAttribute("aria-label", w.n + ", " + w.y + ". " + w.blurb);
@@ -162,7 +225,7 @@ function setActiveNav(slug){
 
 function renderHomeSheet(sheetEl){
   CATEGORIES.forEach(cat => {
-    const w = WOMEN[cat.slug][cat.feature];
+    const w = WOMEN[cat.slug].find(person => person.n === cat.featureName) || WOMEN[cat.slug][0];
     const a = document.createElement("a");
     a.href = cat.page;
     a.className = "reveal";
